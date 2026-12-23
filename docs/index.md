@@ -12,8 +12,7 @@ title: AudioBloom
       visuals to projectors, Syphon hosts, and clean show outputs.
     </p>
     <div class="hero-actions">
-      <a class="button primary" href="https://testflight.apple.com/join/AyHQBwgR">Join TestFlight</a>
-      <a class="button secondary" href="https://www.apple.com/app-store/">Get on App Store</a>
+      <a class="button primary" href="https://apps.apple.com/us/app/audiobloomai/id6769104975?mt=12">Get on the Mac App Store</a>
       <a class="button secondary" href="./getting-started">Set up audio</a>
     </div>
   </div>
@@ -84,8 +83,7 @@ title: AudioBloom
     <p>Promotes the stabilized Milkdrop shell, final source selector, projector/Syphon workflow, Deck B crossfader, media-layer controls, and local experimental audio-semantics features into one public release.</p>
   </div>
   <ul>
-    <li><a href="https://testflight.apple.com/join/AyHQBwgR">Join the free TestFlight</a></li>
-    <li><a href="https://www.apple.com/app-store/">Get on App Store</a></li>
+    <li><a href="https://apps.apple.com/us/app/audiobloomai/id6769104975?mt=12">Get on the Mac App Store</a></li>
     <li><a href="./getting-started">Setup guide</a></li>
   </ul>
 </section>
@@ -93,7 +91,7 @@ title: AudioBloom
 <section class="start-links">
   <h2>Start Here</h2>
   <a href="./getting-started">Install and route audio</a>
-  <a href="https://testflight.apple.com/join/AyHQBwgR">Join TestFlight</a>
+  <a href="https://apps.apple.com/us/app/audiobloomai/id6769104975?mt=12">Get on the Mac App Store</a>
   <a href="./renderers-and-presets">Build a preset workflow</a>
   <a href="./integrations">Send visuals to a projector or Syphon</a>
   <a href="./support">Get support</a>

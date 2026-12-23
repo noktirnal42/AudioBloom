@@ -9,12 +9,8 @@
 
 ## Install
 
-1. Join the [AudioBloomAI TestFlight](https://testflight.apple.com/join/AyHQBwgR), if testing slots are still available.
-2. Install AudioBloomAI from TestFlight.
-3. Launch AudioBloomAI.
-
-The App Store button currently links to Apple's App Store landing page and will
-be replaced with the product page after approval.
+1. Get AudioBloomAI on the [Mac App Store](https://apps.apple.com/us/app/audiobloomai/id6769104975?mt=12).
+2. Launch AudioBloomAI.
 
 ## First Setup
 

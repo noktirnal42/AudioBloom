@@ -10,7 +10,7 @@ Need help with setup, permissions, presets, projector output, Syphon, or camera 
 
 ## Quick Setup Checklist
 
-1. Install AudioBloomAI from [TestFlight](https://testflight.apple.com/join/AyHQBwgR), if testing slots are still available.
+1. Install AudioBloomAI from the [Mac App Store](https://apps.apple.com/us/app/audiobloomai/id6769104975?mt=12).
 2. Open `Settings > Setup` in the app.
 3. Choose one audio source type: `Microphone / Interface`, `All App Audio`, or `Single App Audio`.
 4. Choose the matching microphone, system output, or running app.
