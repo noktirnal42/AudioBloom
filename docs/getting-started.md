@@ -2,7 +2,8 @@
 
 ## Requirements
 
-- macOS 13.0 or later
+- A Mac with Apple silicon
+- macOS 15.6 or later
 - Microphone permission for mic/interface capture
 - System Audio Recording permission for app/system audio capture
 - Camera permission only if you want the live camera layer

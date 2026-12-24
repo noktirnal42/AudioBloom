@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://testflight.apple.com/join/AyHQBwgR">Join TestFlight</a>
+  <a href="https://apps.apple.com/us/app/audiobloomai/id6769104975?mt=12">Mac App Store</a>
   ·
   <a href="https://noktirnal42.github.io/AudioBloom/">Website</a>
   ·
@@ -39,14 +39,11 @@ The application source code, build scripts, internal planning notes, model
 experiments, signing assets, and release engineering documents are private and
 are not published in this repository.
 
-## Try AudioBloomAI
+## Get AudioBloomAI
 
-The first 100 testers can try AudioBloomAI free on TestFlight:
+[AudioBloomAI on the Mac App Store](https://apps.apple.com/us/app/audiobloomai/id6769104975?mt=12)
 
-[Join the AudioBloomAI TestFlight](https://testflight.apple.com/join/AyHQBwgR)
-
-The App Store link on the website currently points to Apple's App Store landing
-page and will be replaced with the product link after approval.
+It needs a Mac with Apple silicon and macOS 15.6 or later.
 
 ## What It Does
 
